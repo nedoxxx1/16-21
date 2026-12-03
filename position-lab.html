@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лаборатория позиционирования - Трошин Артур</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <nav class="main-nav" aria-label="Главное меню">
+        <ul>
+          <li><a href="index.html">Обо мне</a></li>
+          <li><a href="hobby.html">Мои увлечения</a></li>
+          <li><a href="college.html">Мой колледж</a></li>
+          <li><a href="schedule.html">Расписание</a></li>
+          <li><a href="application.html">Заявка</a></li>
+          <li><a href="club.html">Клуб</a></li>
+          <li><a href="styles-check.html">Проверка стилей</a></li>
+          <li><a href="flex-lab.html">Flexbox</a></li>
+          <li><a href="grid-lab.html">CSS Grid</a></li>
+          <li><a href="position-lab.html" aria-current="page">Позиционирование</a></li>
+          <li><a href="responsive-lab.html">Адаптивность</a></li>
+          <li><a href="js-lab.html">JavaScript</a></li>
+        </ul>
+    </nav>
+</header>
+<main id="top">
+    <h1>Лаборатория позиционирования</h1>
+    <p class="lead">Исследуем поведение свойств relative, absolute и sticky.</p>
+    <nav class="page-tools" aria-label="Навигация по лабораторной">
+        <a href="#relative-demo">Relative и Absolute</a>
+        <a href="#sticky-demo">Липкая панель</a>
+        <a href="#top">Наверх</a>
+    </nav>
+
+    <section id="relative-demo">
+        <h2>Relative и absolute</h2>
+        <div class="position-box">
+            <span class="badge">Новинка</span>
+            <h3>Карточка учебного модуля</h3>
+            <p>Этот значок размещён абсолютно относительно родительской карточки с относительным позиционированием.</p>
+        </div>
+    </section>
+
+    <section id="sticky-demo" class="long-text">
+        <h2>Проверка прокрутки и липкого свойства</h2>
+        <p>Уменьшите высоту окна браузера и прокрутите страницу вниз, чтобы увидеть, как панель закрепляется у верхнего края.</p>
+        <p>Добавляем тестовые абзацы, чтобы страница стала достаточно длинной для демонстрации прокрутки...</p>
+        <p>Продолжаем скроллить. Текст плавно уходит под липкую панель, которая имеет сплошной непрозрачный фон.</p>
+        <p>Ещё немного контента для создания длинной прокрутки на стенде.</p>
+    </section>
+</main>
+<footer class="page-footer">
+    <p>Автор: Трошин Артур. Учебная практика УП.09.</p>
+</footer>
+</body>
+</html>

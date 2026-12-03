@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Расписание — Трошин Артур</title>
+</head>
+<body>
+  <header>
+      <nav class="main-nav" aria-label="Главное меню">
+        <ul>
+          <li><a href="index.html">Обо мне</a></li>
+          <li><a href="hobby.html">Мои увлечения</a></li>
+          <li><a href="college.html">Мой колледж</a></li>
+          <li><a href="schedule.html" aria-current="page">Расписание</a></li>
+          <li><a href="application.html">Заявка</a></li>
+          <li><a href="club.html">Клуб</a></li>
+          <li><a href="styles-check.html">Проверка стилей</a></li>
+          <li><a href="flex-lab.html">Flexbox</a></li>
+          <li><a href="grid-lab.html">CSS Grid</a></li>
+          <li><a href="position-lab.html">Позиционирование</a></li>
+          <li><a href="responsive-lab.html">Адаптивность</a></li>
+          <li><a href="js-lab.html">JavaScript</a></li>
+        </ul>
+      </nav>
+    </header>
+
+  <main>
+    <h1>Моё учебное расписание</h1>
+    <p class="site-note">Учебный пример, не официальное расписание группы.</p>
+
+    <table>
+      <caption>Занятия на два учебных дня</caption>
+      <thead>
+        <tr>
+          <th scope="col">День</th>
+          <th scope="col">Пара</th>
+          <th scope="col">Занятие</th>
+          <th scope="col">Кабинет</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th rowspan="3" scope="rowgroup">Понедельник</th>
+          <td>1</td>
+          <td>Основы алгоритмизации и программирования</td>
+          <td>304</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Веб-разработка (HTML/CSS)</td>
+          <td>404</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Иностранный язык</td>
+          <td>215</td>
+        </tr>
+      </tbody>
+      <tbody>
+        <tr>
+          <th rowspan="3" scope="rowgroup">Вторник</th>
+          <td>1</td>
+          <td>Базы данных</td>
+          <td>402</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Операционные системы</td>
+          <td>308</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Физическая культура</td>
+          <td>Спортзал</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <th colspan="3" scope="row">Всего пар</th>
+          <td>6</td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <h2>Как читать расписание</h2>
+    <p>В таблице указаны занятия на понедельник и вторник, сгруппированные по дням недели. Для каждой пары обозначен её порядковый номер, название дисциплины и номер аудитории.</p>
+  </main>
+
+  <footer class="page-footer">
+    <p>Автор: Трошин Артур. Учебная практика УП.09.</p>
+  </footer>
+</body>
+</html>

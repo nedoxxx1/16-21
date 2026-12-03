@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лаборатория CSS Grid - Трошин Артур</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <nav class="main-nav" aria-label="Главное меню">
+        <ul>
+          <li><a href="index.html">Обо мне</a></li>
+          <li><a href="hobby.html">Мои увлечения</a></li>
+          <li><a href="college.html">Мой колледж</a></li>
+          <li><a href="schedule.html">Расписание</a></li>
+          <li><a href="application.html">Заявка</a></li>
+          <li><a href="club.html">Клуб</a></li>
+          <li><a href="styles-check.html">Проверка стилей</a></li>
+          <li><a href="flex-lab.html">Flexbox</a></li>
+          <li><a href="grid-lab.html" aria-current="page">CSS Grid</a></li>
+          <li><a href="position-lab.html">Позиционирование</a></li>
+          <li><a href="responsive-lab.html">Адаптивность</a></li>
+          <li><a href="js-lab.html">JavaScript</a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <h1>Лаборатория CSS Grid</h1>
+    <p class="lead">
+        На этой странице исследуется построение современных адаптивных двумерных сеток с помощью технологии CSS Grid.
+    </p>
+
+    <section>
+        <h2>Экспериментальная сетка</h2>
+        <p>
+            Наша демонстрационная сетка состоит из трех колонок и шести элементов. Последний элемент растянут на всю доступную ширину.
+        </p>
+        <div class="grid-demo">
+            <div class="grid-item">01. Адаптивность</div>
+            <div class="grid-item">02. Скорость работы</div>
+            <div class="grid-item">03. Кроссбраузерность</div>
+            <div class="grid-item">04. Доступность для всех</div>
+            <div class="grid-item">05. Чистый исходный код</div>
+            <div class="grid-item grid-item-total">06. Финальный блок</div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Именованные области макета</h2>
+        <div class="area-demo">
+            <header class="area-head">
+                <h3>Верхняя панель управления</h3>
+                <p>Этот блок занимает всю верхнюю строку сетки и служит шапкой нашего экспериментального стенда.</p>
+            </header>
+            <div class="area-main">
+                <h3>Основной контент зоны</h3>
+                <p>Основная область контента автоматически занимает две доли (2fr) всего свободного пространства.</p>
+                <p>Здесь располагается подробное описание проведенных тестов и замеров поведения элементов.</p>
+            </div>
+            <aside class="area-side">
+                <h3>Боковое меню информации</h3>
+                <p>Боковой блок занимает ровно одну долю (1fr) свободного пространства.</p>
+            </aside>
+        </div>
+    </section>
+</main>
+<footer class="page-footer">
+    <p>Автор: Трошин Артур. Учебная практика УП.09.</p>
+</footer>
+</body>
+</html>

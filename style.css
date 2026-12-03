@@ -1,0 +1,510 @@
+/* Палитра: фон #f7f3eb, текст #3d342b, заголовки #5c3a21, ссылки #9c6635, акцент #a63d2d */
+
+html {
+    font-size: 16px;
+  }
+  
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #3d342b;
+    background-color: #f7f3eb;
+  }
+  
+  h1, h2, h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #5c3a21;
+  }
+  
+  h1 {
+    font-size: 2rem;
+    line-height: 1.2;
+  }
+  
+  h2 {
+    font-size: 1.5rem;
+    line-height: 1.3;
+  }
+  
+  p, li {
+    max-width: 70ch;
+  }
+  
+
+  #top {
+    letter-spacing: 0.03em;
+  }
+  
+  .lead {
+    font-size: 1.125rem;
+  }
+  
+  .site-note {
+    font-style: italic;
+    color: #6e5f50;
+  }
+  
+  .page-footer {
+    font-size: 0.9rem;
+  }
+  
+  .page-footer p {
+    color: #5c4f42;
+  }
+  
+
+  a {
+    color: #9c6635;
+    text-decoration-thickness: 0.08em;
+    text-underline-offset: 0.15em;
+  }
+  
+  a:visited {
+    color: #7a4b5c;
+  }
+  
+  a:hover {
+    color: #a63d2d;
+  }
+  
+  a:focus-visible {
+    outline: 3px solid #c97a1e;
+    outline-offset: 3px;
+  }
+  
+  .external-link {
+    color: #82491b;
+  }
+  
+
+  .main-nav a {
+    color: #8c5220;
+  }
+  
+  .main-nav a:hover {
+    color: #a63d2d;
+  }
+  
+  .main-nav a:focus {
+    outline: 2px solid #5c3a21;
+    outline-offset: 3px;
+  }
+  
+  caption, legend, figcaption {
+    font-weight: bold;
+    font-size: 0.95rem;
+    color: #5c3a21;
+  }
+  
+
+  .club-news {
+    color: #4a3525;
+  }
+  
+  .club-note {
+    color: #6e5f50;
+    font-style: italic;
+  }
+
+
+*, *::before, *::after {
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+  }
+  
+  header, main, footer {
+    width: min(100% - 2rem, 70rem);
+    margin-inline: auto;
+  }
+  
+  main {
+    padding-block: 2rem;
+  }
+  
+  section {
+    margin-block: 2rem;
+  }
+  
+  h1, h2, h3, p, ul, ol, figure {
+    margin-top: 0;
+  }
+  
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+  
+
+  .main-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+  
+  .main-nav a {
+    display: inline-block;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #d4c4b0;   
+    border-radius: 0.35rem;
+    background-color: #fcfaf5;     
+    color: #8c5220;
+    text-decoration: none;
+  }
+  
+  .main-nav a:hover {
+    background-color: #efe6d5; 
+    color: #a63d2d;
+  }
+  
+  .main-nav a:focus-visible {
+    outline: 3px solid #c97a1e;
+    outline-offset: 2px;
+  }
+  
+  .card-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  
+  .card {
+    flex: 1 1 15rem;
+    padding: 1rem;
+    border: 1px solid #d4c4b0;
+    border-radius: 0.5rem;
+    background-color: #fffdf9;  
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fffdf9;
+  }
+  
+  th, td {
+    padding: 0.65rem;
+    border: 1px solid #cbb8a0;
+    text-align: left;
+  }
+  
+  th {
+    background-color: #efe6d5; 
+    color: #5c3a21;
+  }
+  
+  input, select, textarea, button {
+    font: inherit;
+  }
+  
+  input, select, textarea {
+    width: 100%;
+    max-width: 32rem;
+    padding: 0.55rem;
+    border: 1px solid #b8a389;
+    border-radius: 0.35rem;
+    background-color: #fffdf9;
+    color: #3d342b;
+  }
+  
+  input[type="radio"],
+  input[type="checkbox"] {
+    width: auto;
+  }
+  
+  button {
+    padding: 0.6rem 1rem;
+    border: 1px solid #8c5220;
+    border-radius: 0.35rem;
+    background-color: #efe6d5;
+    color: #5c3a21;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: #e3d4b9;
+  }
+
+  
+  .flex-demo {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    padding: 1rem;
+    border: 1px solid #d4c4b0;
+    border-radius: 0.5rem;
+    background-color: #fcfaf5;
+  }
+  
+  .flex-item {
+    flex: 1 1 10rem;
+    padding: 0.75rem;
+    border: 1px solid #b8a389;
+    border-radius: 0.35rem;
+    background-color: #efe6d5;
+    color: #3d342b;
+  }
+  
+  .actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem;
+    border: 1px solid #d4c4b0;
+    border-radius: 0.5rem;
+    background-color: #fcfaf5;
+  }
+  
+  .actions-status {
+    margin: 0;
+  }
+  
+  .actions-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  
+  .button-link,
+  .actions button {
+    display: inline-block;
+    padding: 0.6rem 1rem;
+    border: 1px solid #b8a389;
+    border-radius: 0.35rem;
+    background-color: #efe6d5;
+    color: #5c3a21;
+    font: inherit;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  
+  .button-link:hover,
+  .actions button:hover {
+    background-color: #e3d4b9;
+    color: #a63d2d;
+  }
+  
+  .profile-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem;
+    border: 1px solid #d4c4b0;
+    border-radius: 0.5rem;
+    background-color: #fffdf9;
+  }
+  
+  .profile-avatar {
+    width: 8rem;
+    max-width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+  }
+  
+  .profile-text {
+    flex: 1 1 16rem;
+  }
+  
+  .profile-text h3 {
+    margin-top: 0;
+  }
+  
+  .profile-link {
+    display: inline-block;
+    padding: 0.6rem 1rem;
+    border: 1px solid #b8a389;
+    border-radius: 0.35rem;
+    background-color: #efe6d5;
+    color: #5c3a21;
+    text-decoration: none;
+  }
+  
+  .profile-link:hover {
+    background-color: #e3d4b9;
+    color: #a63d2d;
+  }
+  
+  figure {
+    margin-inline: 0;
+    margin-bottom: 1.5rem;
+  }
+  
+  ol li::marker {
+    font-weight: bold;
+    color: #5c3a21;
+  }
+  
+  .grid-demo {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.75rem;
+    padding: 1rem;
+    border: 1px solid #d4c4b0;
+    border-radius: 0.5rem;
+    background-color: #fcfaf5;
+    margin-bottom: 2rem;
+}
+
+.grid-item {
+    padding: 1rem;
+    border: 1px solid #b8a389;
+    border-radius: 0.35rem;
+    background-color: #fffdf9;
+    font-weight: bold;
+    color: #3d342b;
+}
+
+.grid-item-total {
+    grid-column: 1 / -1;
+    background-color: #efe6d5;
+    color: #5c3a21;
+}
+
+/* Шаг 3. Именованные области */
+.area-demo {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-areas:
+        "head head"
+        "main side";
+    gap: 1rem;
+    background-color: #fcfaf5;
+    padding: 1rem;
+    border: 1px solid #d4c4b0;
+    border-radius: 0.5rem;
+}
+
+.area-head {
+    grid-area: head;
+    background-color: #efe6d5;
+    padding: 1rem;
+    border: 1px solid #b8a389;
+    border-radius: 0.35rem;
+}
+
+.area-main {
+    grid-area: main;
+    background-color: #fffdf9;
+    padding: 1rem;
+    border: 1px solid #b8a389;
+    border-radius: 0.35rem;
+}
+
+.area-side {
+    grid-area: side;
+    background-color: #fffdf9;
+    padding: 1rem;
+    border: 1px solid #b8a389;
+    border-radius: 0.35rem;
+}
+
+.position-box {
+    position: relative;
+    max-width: 32rem;
+    padding: 2.5rem 1rem 1rem;
+    border: 1px solid #d4c4b0;
+    border-radius: 0.5rem;
+    background-color: #fffdf9;
+}
+
+.badge {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.25rem;
+    color: #ffffff;
+    background-color: #a63d2d; /* Твой красный акцент */
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.page-tools {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-block: 1rem;
+    padding: 0.75rem;
+    border: 1px solid #d4c4b0;
+    background-color: #efe6d5; /* Непрозрачный бежевый фон */
+}
+
+.page-tools a {
+    display: inline-block;
+    padding: 0.35rem 0.6rem;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Липкий подвал через Flexbox */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* ==========================================================================
+   Пара 18. Адаптивная вёрстка и медиазапросы (Mobile First)
+   ========================================================================== */
+
+.page-container {
+    width: min(100% - 2rem, 70rem);
+    margin-inline: auto;
+}
+
+.responsive-hero {
+    display: grid;
+    gap: 1.25rem;
+    align-items: center;
+    padding-block: 1.5rem;
+}
+
+.feature-grid {
+    display: grid;
+    gap: 1rem;
+}
+
+.feature-grid article {
+    min-width: 0;
+    padding: 1rem;
+    border: 1px solid #d4c4b0;
+    border-radius: 0.5rem;
+    background-color: #fffdf9;
+}
+
+/* Медиазапрос для планшетов */
+@media (min-width: 48rem) {
+    .responsive-hero {
+        grid-template-columns: 1.2fr 1fr;
+    }
+    .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Медиазапрос для компьютеров */
+@media (min-width: 70rem) {
+    .feature-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .responsive-hero {
+        gap: 2.5rem;
+    }
+}
